@@ -17,6 +17,9 @@ export const affiliateSlots = {
   NEOM: "",
   "British Wool / Agnella": "",
   Alpine: "",
+  Rockfon: "",
+  "Sensory Direct": "",
+  "Dulux Trade": "",
   COAT: "",
   Little_Greene: "",
 };
