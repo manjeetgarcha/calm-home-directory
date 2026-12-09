@@ -17,8 +17,15 @@ export const affiliateSlots = {
   NEOM: "",
   "British Wool / Agnella": "",
   Alpine: "",
+  "Sensory Direct": "",
+  "Flare Audio": "",
+  Dulora: "",
+  "EQ Acoustics": "",
+  Earthborn: "",
   COAT: "",
   Little_Greene: "",
+  Benjamin_Moore: "",
+  Dulux_Trade: "",
 };
 
 export function resolveHref(slot, plainUrl) {
