@@ -82,8 +82,8 @@ function assert(condition, message) {
   if (!condition) throw new Error(message);
 }
 
-assert(products.length === 34, "expected 34 products");
-assert(paints.length === 30, "expected 30 paints");
+assert(products.length === 41, "expected 41 products");
+assert(paints.length === 35, "expected 35 paints");
 assertEqualFiles(products, "src/data/products_launch.csv");
 assertEqualFiles(paints, "src/data/paints_launch.csv");
 
@@ -134,7 +134,7 @@ const sleep = cards.filter((card) =>
     price: "any",
   }),
 );
-assert(sleep.length === 17, `sleep support count ${sleep.length}`);
+assert(sleep.length === 19, `sleep support count ${sleep.length}`);
 
 const warm = cards.filter((card) =>
   matchProduct(card, {
@@ -223,6 +223,8 @@ assert(
 
 const fitting = cards.filter((card) => card.voc === "fitting-note");
 assert(fitting.length === 1, "expected one low-VOC fitting note");
+const certified = cards.filter((card) => card.voc === "certified");
+assert(certified.length === 1, "expected one named VOC certificate");
 assert(displayText("unknown").includes("Not published"), "unknown display");
 assert(displayText("unknown (fitting uses low-VOC adhesive advice)").startsWith("Not published"), "voc display");
 assert(displayText(null) === "Not published", "null display");
